@@ -15,7 +15,7 @@ importers:
 packages:
 
   typescript@file:../ErrorScript/typescript-6.0.0-errorscript.tgz:
-    resolution: {integrity: sha512-yG5gTOmf1Yxlr6C5hTfB9enmX2epLRus56Xfa1kDDfciuu3CgmrtJSzjSx7d82JTIukwFYL8HrefVeqA/D+PXg==, tarball: file:../ErrorScript/typescript-6.0.0-errorscript.tgz}
+    resolution: {integrity: sha512-eugo9iRvRcHix/uifAYfesVX1ojA2exOYWyyCELe/MfxNG1G7YN1agmwrXYrx7H9XTg9ACDU12m+7y/HXRn40w==, tarball: file:../ErrorScript/typescript-6.0.0-errorscript.tgz}
     version: 6.0.0-errorscript
     engines: {node: '>=14.17'}
     hasBin: true
